@@ -6,6 +6,11 @@ Versioning: [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [2.50.15-c1.0] - 2026-12-17
+
+### Changed
+- n8n updated to 2.50.15.
+
 ## [2.50.14-c1.0] - 2026-12-16
 
 ### Changed
