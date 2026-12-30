@@ -1,6 +1,6 @@
 FROM node:24-alpine3.20
 
-ARG N8N_VERSION=2.50.21
+ARG N8N_VERSION=2.50.22
 
 RUN apk add --no-cache \
     ghostscript \
